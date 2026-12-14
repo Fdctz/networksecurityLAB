@@ -41,7 +41,7 @@ def manage_client(conn: socket.socket):
         for raw in ingresso:
             raw = raw.rstrip("\r\n")
             uscita = respond(raw)
-            conn.sendall((exit + "\n").encode("ascii"))
+            conn.sendall((uscita + "\n").encode("ascii"))
 
 
 def start_server():
